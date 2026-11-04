@@ -1,0 +1,19 @@
+# Data processing
+numpy
+pandas
+pyarrow
+
+# Visualization and notebooks
+matplotlib
+seaborn
+jupyter
+
+# Machine learning
+scikit-learn
+xgboost
+
+# Deep learning (LSTM/GRU)
+tensorflow
+
+# Vietnamese stock data collection
+vnstock
