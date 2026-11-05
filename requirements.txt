@@ -1,3 +1,5 @@
+--extra-index-url https://vnstocks.com/api/packages
+
 # Data processing
 numpy
 pandas
